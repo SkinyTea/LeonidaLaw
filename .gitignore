@@ -1,0 +1,16 @@
+# Rust build outputs
+/target/
+*.so
+
+# Packaged release artifacts (upload to GitHub Releases instead)
+/dist/
+*.tar.gz
+*.zip
+
+# Raw local screenshot captures (optimized assets live in /images/)
+/screenshots/
+
+# Python / OS noise
+__pycache__/
+*.pyc
+.DS_Store

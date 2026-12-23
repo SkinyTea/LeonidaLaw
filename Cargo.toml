@@ -1,0 +1,21 @@
+[package]
+name = "leonida-law"
+version = "0.1.3"
+edition = "2024"
+license = "MIT"
+publish = false
+
+[lib]
+name = "leonida_law"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+# Points to a local PengVIn checkout (expects a sibling `../PengVIn` directory by default).
+pengvin-mod = { path = "../PengVIn/crates/pengvin-mod" }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+panic = "unwind"
+
+[workspace]

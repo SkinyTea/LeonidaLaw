@@ -1,0 +1,6 @@
+name = "Leonida Law"
+version = "0.1.3"
+author = "skinytea & Neon"
+description = "Realistic GTA VI policing: non-lethal self-defense immunity, patrol cops arresting hostile NPCs, witness-aware crime reporting, crime-scene search dispatch, and per-crime + rural/wilderness response delays with an optional HUD timer."
+library = "libleonida_law.so"
+enabled = false
